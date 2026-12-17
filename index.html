@@ -350,9 +350,7 @@ nav{
 .contact-card a{color:var(--cyan);overflow-wrap:anywhere}
 
 /* RESUME DOWNLOAD SECTION */
-.resume-section{
-  margin-top:30px;
-}
+.resume-section{margin-top:30px}
 .resume-heading{
   font-family:"Space Grotesk",sans-serif;
   font-size:1.5rem;
@@ -371,20 +369,10 @@ nav{
   justify-content:center;
   gap:12px;
 }
-.resume-icon{
-  font-size:2rem;
-  color:var(--cyan);
-}
-.resume-card h3{
-  margin-bottom:0;
-}
-.resume-card p{
-  color:var(--muted);
-  font-size:.86rem;
-}
-.resume-card .btn{
-  margin-top:8px;
-}
+.resume-icon{font-size:2rem;color:var(--cyan)}
+.resume-card h3{margin-bottom:0}
+.resume-card p{color:var(--muted);font-size:.86rem}
+.resume-card .btn{margin-top:8px}
 
 .contact-form{
   margin-top:25px;
@@ -516,6 +504,7 @@ footer{
     that address real-world challenges.
   </p>
 
+  <!-- HERO BUTTONS: NO RESUME BUTTONS HERE -->
   <div class="hero-actions">
     <a class="btn btn-primary" href="#projects">Explore My Projects</a>
     <a class="btn btn-outline" href="#contact">Contact Me</a>
@@ -964,7 +953,7 @@ footer{
 </div>
 </section>
 
-<!-- CONTACT -->
+<!-- CONTACT SECTION: BOTH RESUMES ARE KEPT HERE -->
 <section class="section" id="contact">
 <div class="container">
 <div class="section-heading">
@@ -992,7 +981,7 @@ footer{
   </div>
 </div>
 
-<!-- TWO RESUMES - CONTACT SECTION ONLY -->
+<!-- TWO RESUME DOWNLOAD CARDS: CONTACT SECTION ONLY -->
 <div class="resume-section">
   <h3 class="resume-heading">Download My <span class="gradient-text">Resumes</span></h3>
   <p class="resume-description">
@@ -1002,7 +991,7 @@ footer{
   <div class="grid two-col">
 
     <article class="card resume-card">
-      <div class="resume-icon">📄</div>
+      <div class="resume-icon" aria-hidden="true">📄</div>
       <h3>AI Engineer Resume</h3>
       <p>Resume highlighting my Artificial Intelligence and Machine Learning skills, projects and experience.</p>
       <a
@@ -1014,7 +1003,7 @@ footer{
     </article>
 
     <article class="card resume-card">
-      <div class="resume-icon">📄</div>
+      <div class="resume-icon" aria-hidden="true">📄</div>
       <h3>AI/ML Engineer Resume</h3>
       <p>Resume highlighting my AI/ML technical background, deep-learning projects and practical experience.</p>
       <a
