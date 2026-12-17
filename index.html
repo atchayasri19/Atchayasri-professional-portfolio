@@ -168,14 +168,9 @@ nav{
   width:76%;aspect-ratio:1;
   border-radius:50%;
   overflow:hidden;
-  background:
-    radial-gradient(circle at 35% 30%,#183b72 0%,#0d1b3b 42%,#080d20 75%);
+  background:radial-gradient(circle at 35% 30%,#183b72 0%,#0d1b3b 42%,#080d20 75%);
   border:1px solid #58c9ff99;
-  box-shadow:
-    0 0 25px #329eff55,
-    0 0 65px #3c8dff35,
-    inset -20px -10px 40px #000b,
-    inset 10px 5px 35px #47d7ff33;
+  box-shadow:0 0 25px #329eff55,0 0 65px #3c8dff35,inset -20px -10px 40px #000b,inset 10px 5px 35px #47d7ff33;
   animation:globeFloat 5s ease-in-out infinite;
 }
 .globe::before{
@@ -353,6 +348,44 @@ nav{
 .contact-card{text-align:center}
 .contact-card p{margin:8px 0}
 .contact-card a{color:var(--cyan);overflow-wrap:anywhere}
+
+/* RESUME DOWNLOAD SECTION */
+.resume-section{
+  margin-top:30px;
+}
+.resume-heading{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:1.5rem;
+  margin-bottom:8px;
+}
+.resume-description{
+  color:var(--muted);
+  font-size:.9rem;
+  margin-bottom:20px;
+}
+.resume-card{
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+.resume-icon{
+  font-size:2rem;
+  color:var(--cyan);
+}
+.resume-card h3{
+  margin-bottom:0;
+}
+.resume-card p{
+  color:var(--muted);
+  font-size:.86rem;
+}
+.resume-card .btn{
+  margin-top:8px;
+}
+
 .contact-form{
   margin-top:25px;
   padding:30px;
@@ -485,7 +518,6 @@ footer{
 
   <div class="hero-actions">
     <a class="btn btn-primary" href="#projects">Explore My Projects</a>
-    <a class="btn btn-outline" href="assets/resume/Atchayasri_R_Resume.pdf" download>Download Resume ↓</a>
     <a class="btn btn-outline" href="#contact">Contact Me</a>
   </div>
 </div>
@@ -682,7 +714,6 @@ footer{
 
 <div class="grid three-col" id="projectGrid">
 
-<!-- HAND GESTURE -->
 <article class="card project-card" data-category="vision ai">
   <span class="project-type">Computer Vision Project</span>
   <h3>Hand Gesture Slide Controller</h3>
@@ -694,16 +725,11 @@ footer{
     <li>Used PyAutoGUI to automate slide navigation without requiring a physical keyboard.</li>
   </ul>
   <div class="tag-list">
-    <span class="tag">Python</span>
-    <span class="tag">OpenCV</span>
-    <span class="tag">MediaPipe</span>
-    <span class="tag">PyAutoGUI</span>
-    <span class="tag">Computer Vision</span>
+    <span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">MediaPipe</span><span class="tag">PyAutoGUI</span><span class="tag">Computer Vision</span>
   </div>
   <a class="card-link" href="https://github.com/atchayasri19/Hand-gesture-slide-controller" target="_blank" rel="noopener">View GitHub ↗</a>
 </article>
 
-<!-- OBJECT TRACKING -->
 <article class="card project-card" data-category="vision ai">
   <span class="project-type">Computer Vision Project</span>
   <h3>Object Tracking Based on Colour</h3>
@@ -715,16 +741,11 @@ footer{
     <li>Implemented real-time object tracking based on the detected colour.</li>
   </ul>
   <div class="tag-list">
-    <span class="tag">Python</span>
-    <span class="tag">OpenCV</span>
-    <span class="tag">NumPy</span>
-    <span class="tag">Image Processing</span>
-    <span class="tag">Computer Vision</span>
+    <span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">NumPy</span><span class="tag">Image Processing</span><span class="tag">Computer Vision</span>
   </div>
   <a class="card-link" href="https://github.com/atchayasri19/object-tracking-based-on-colour" target="_blank" rel="noopener">View GitHub ↗</a>
 </article>
 
-<!-- IPL -->
 <article class="card project-card" data-category="data ai">
   <span class="project-type">Data Science Project</span>
   <h3>IPL 2026 Prediction</h3>
@@ -736,15 +757,11 @@ footer{
     <li>Organised the project workflow to generate and present prediction results.</li>
   </ul>
   <div class="tag-list">
-    <span class="tag">Python</span>
-    <span class="tag">Data Analysis</span>
-    <span class="tag">Prediction</span>
-    <span class="tag">Data Science</span>
+    <span class="tag">Python</span><span class="tag">Data Analysis</span><span class="tag">Prediction</span><span class="tag">Data Science</span>
   </div>
   <a class="card-link" href="https://github.com/atchayasri19/IPL-2026-Prediction" target="_blank" rel="noopener">View GitHub ↗</a>
 </article>
 
-<!-- HANDWRITTEN DIGIT -->
 <article class="card project-card" data-category="ai vision">
   <span class="project-type">Deep Learning Project</span>
   <h3>Handwritten Digit Recognition</h3>
@@ -756,17 +773,11 @@ footer{
     <li>Evaluated model performance and achieved approximately 98% accuracy, based on the project results.</li>
   </ul>
   <div class="tag-list">
-    <span class="tag">Python</span>
-    <span class="tag">TensorFlow</span>
-    <span class="tag">Keras</span>
-    <span class="tag">CNN</span>
-    <span class="tag">ANN</span>
-    <span class="tag">Deep Learning</span>
+    <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">CNN</span><span class="tag">ANN</span><span class="tag">Deep Learning</span>
   </div>
   <span class="card-link">Academic Project</span>
 </article>
 
-<!-- PLANT DISEASE -->
 <article class="card project-card" data-category="ai vision">
   <span class="project-type">Academic Project</span>
   <h3>Plant Disease Detection and Pesticide Recommendation</h3>
@@ -778,16 +789,11 @@ footer{
     <li>Designed the system to support plant disease identification and assist in selecting appropriate treatments.</li>
   </ul>
   <div class="tag-list">
-    <span class="tag">Python</span>
-    <span class="tag">TensorFlow</span>
-    <span class="tag">Keras</span>
-    <span class="tag">OpenCV</span>
-    <span class="tag">Deep Learning</span>
+    <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">OpenCV</span><span class="tag">Deep Learning</span>
   </div>
   <span class="card-link">Academic Project</span>
 </article>
 
-<!-- HAZARDOUS MATERIAL -->
 <article class="card project-card" data-category="ai vision">
   <span class="project-type">Computer Vision Project</span>
   <h3>AI-Based Hazardous Material Detection</h3>
@@ -799,16 +805,11 @@ footer{
     <li>Trained and evaluated the model for automated hazardous material identification.</li>
   </ul>
   <div class="tag-list">
-    <span class="tag">Python</span>
-    <span class="tag">TensorFlow</span>
-    <span class="tag">OpenCV</span>
-    <span class="tag">Deep Learning</span>
-    <span class="tag">Computer Vision</span>
+    <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span><span class="tag">Deep Learning</span><span class="tag">Computer Vision</span>
   </div>
   <span class="card-link">Academic Project</span>
 </article>
 
-<!-- FINAL YEAR -->
 <article class="card project-card" data-category="ai vision">
   <span class="project-type">Final-Year Project · In Development</span>
   <h3>Multimodal AI-Based Disaster Intelligence and Vulnerability-Aware Emergency Response Prioritization System</h3>
@@ -821,11 +822,7 @@ footer{
     <li>Providing safety recommendations, shelter suggestions and alerts.</li>
   </ul>
   <div class="tag-list">
-    <span class="tag">Artificial Intelligence</span>
-    <span class="tag">Machine Learning</span>
-    <span class="tag">Deep Learning</span>
-    <span class="tag">Python</span>
-    <span class="tag">Disaster Intelligence</span>
+    <span class="tag">Artificial Intelligence</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning</span><span class="tag">Python</span><span class="tag">Disaster Intelligence</span>
   </div>
   <span class="card-link">Final-Year Project · In Development</span>
 </article>
@@ -892,7 +889,6 @@ footer{
   <p style="margin-top:12px">Data Science and AI Workshop – DataMites (October 2025).</p>
 </article>
 
-<!-- HCL GUVI COURSES -->
 <article class="card">
   <span class="project-type">HCL GUVI Certifications</span>
   <h3>Data Visualization in Python</h3>
@@ -993,6 +989,42 @@ footer{
   <div class="card contact-card">
     <h3>GitHub</h3>
     <p><a href="https://github.com/atchayasri19" target="_blank" rel="noopener">github.com/atchayasri19 ↗</a></p>
+  </div>
+</div>
+
+<!-- TWO RESUMES - CONTACT SECTION ONLY -->
+<div class="resume-section">
+  <h3 class="resume-heading">Download My <span class="gradient-text">Resumes</span></h3>
+  <p class="resume-description">
+    Choose the resume that best matches the role you are applying for.
+  </p>
+
+  <div class="grid two-col">
+
+    <article class="card resume-card">
+      <div class="resume-icon">📄</div>
+      <h3>AI Engineer Resume</h3>
+      <p>Resume highlighting my Artificial Intelligence and Machine Learning skills, projects and experience.</p>
+      <a
+        class="btn btn-primary"
+        href="assets/resume/Atchayasri%20AI%20Engineer.pdf"
+        download="Atchayasri_AI_Engineer_Resume.pdf">
+        Download AI Engineer Resume ↓
+      </a>
+    </article>
+
+    <article class="card resume-card">
+      <div class="resume-icon">📄</div>
+      <h3>AI/ML Engineer Resume</h3>
+      <p>Resume highlighting my AI/ML technical background, deep-learning projects and practical experience.</p>
+      <a
+        class="btn btn-primary"
+        href="assets/resume/Atchayasri%20AIML%20Engineer.pdf"
+        download="Atchayasri_AIML_Engineer_Resume.pdf">
+        Download AI/ML Engineer Resume ↓
+      </a>
+    </article>
+
   </div>
 </div>
 
