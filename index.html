@@ -2,757 +2,1452 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Atchayasri R | AI & ML Engineer, Data Science and Data Analytics Portfolio">
-<meta name="author" content="Atchayasri R">
-<meta name="theme-color" content="#080b18">
-<title>Atchayasri R | AI & Data Science Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Atchayasri | AI & Data Science Professional</title>
+  <meta name="description" content="Atchayasri's professional portfolio showcasing Artificial Intelligence, Machine Learning, Data Science, Data Analytics, Python development and technology projects.">
+  <meta name="author" content="Atchayasri">
 
-<style>
-:root {
-  --bg:#080b18;
-  --surface:#101629;
-  --surface2:#151e35;
-  --text:#f3f6ff;
-  --muted:#a3aec7;
-  --blue:#48a9ff;
-  --cyan:#43e0e5;
-  --purple:#a78bfa;
-  --border:rgba(130,160,220,.17);
-  --gradient:linear-gradient(120deg,#48a9ff,#a78bfa,#43e0e5);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{
-  font-family:"DM Sans",sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.7;
-  overflow-x:hidden;
-}
-a{color:inherit;text-decoration:none}
-.container{width:min(1120px,90%);margin:auto}
-.section{padding:95px 0}
-.section-heading{margin-bottom:38px}
-.eyebrow{
-  color:var(--cyan);
-  text-transform:uppercase;
-  letter-spacing:3px;
-  font-size:.78rem;
-  font-weight:700;
-}
-h2{
-  font-family:"Space Grotesk",sans-serif;
-  font-size:clamp(2rem,5vw,3rem);
-  line-height:1.2;
-  margin-top:10px;
-}
-.section-intro{color:var(--muted);margin-top:12px;max-width:700px}
-.gradient-text{
-  background:var(--gradient);
-  background-clip:text;
-  -webkit-background-clip:text;
-  color:transparent;
-}
-.background-glow{
-  position:fixed;
-  width:450px;
-  height:450px;
-  border-radius:50%;
-  filter:blur(120px);
-  opacity:.12;
-  pointer-events:none;
-  z-index:-1;
-}
-.glow-one{background:#287bff;top:5%;left:-180px}
-.glow-two{background:#8b5cf6;right:-200px;top:45%}
+  <meta property="og:title" content="Atchayasri | AI & Data Science Portfolio">
+  <meta property="og:description" content="Explore my projects, technical skills, internships and professional journey in AI and Data Science.">
+  <meta property="og:type" content="website">
 
-/* Navigation */
-header{
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:rgba(8,11,24,.92);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--border);
-}
-nav{
-  min-height:76px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-}
-.logo{
-  font-family:"Space Grotesk",sans-serif;
-  font-weight:700;
-  font-size:1.3rem;
-}
-.logo span{color:var(--cyan)}
-.nav-links{
-  display:flex;
-  gap:19px;
-  list-style:none;
-  align-items:center;
-}
-.nav-links a{color:var(--muted);font-size:.85rem}
-.nav-links a:hover{color:var(--cyan)}
-.menu-toggle{
-  display:none;
-  background:transparent;
-  border:1px solid var(--border);
-  color:white;
-  padding:7px 12px;
-  border-radius:8px;
-  cursor:pointer;
-}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-/* Hero */
-.hero{
-  min-height:680px;
-  display:flex;
-  align-items:center;
-  padding:80px 0;
-}
-.hero-grid{
-  display:grid;
-  grid-template-columns:1.35fr .8fr;
-  align-items:center;
-  gap:65px;
-}
-.availability{
-  display:inline-flex;
-  align-items:center;
-  gap:9px;
-  border:1px solid var(--border);
-  background:var(--surface);
-  color:var(--cyan);
-  padding:8px 14px;
-  border-radius:30px;
-  font-size:.82rem;
-  margin-bottom:24px;
-}
-.availability:before{
-  content:"";
-  width:8px;height:8px;
-  border-radius:50%;
-  background:#48df9a;
-  box-shadow:0 0 12px #48df9a;
-}
-.hero h1{
-  font-family:"Space Grotesk",sans-serif;
-  font-size:clamp(2.8rem,6vw,5rem);
-  line-height:1.08;
-  letter-spacing:-2px;
-}
-.hero h3{color:var(--muted);font-size:1.2rem;margin:20px 0}
-.hero p{color:var(--muted);max-width:650px}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:12px 19px;
-  border-radius:9px;
-  font-weight:700;
-  font-size:.88rem;
-  transition:.25s;
-  border:1px solid var(--border);
-  cursor:pointer;
-}
-.btn-primary{background:var(--gradient);color:#07101c;border:0}
-.btn-outline{color:var(--text);background:var(--surface)}
-.btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px #398cff25}
-.hero-image-wrap{
-  width:min(330px,100%);
-  aspect-ratio:4/5;
-  margin:auto;
-  padding:7px;
-  border-radius:28px;
-  background:var(--gradient);
-  box-shadow:0 0 65px #438dff25;
-}
-.hero-image{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center top;
-  border-radius:23px;
-  display:block;
-  background:var(--surface);
-}
-.image-note{text-align:center;color:var(--muted);font-size:.75rem;margin-top:12px}
+  <style>
+    :root {
+      --bg: #070b16;
+      --bg-light: #0c1324;
+      --card: rgba(17, 27, 48, 0.78);
+      --text: #f4f7ff;
+      --muted: #a2aec4;
+      --blue: #56a8ff;
+      --cyan: #52e0df;
+      --purple: #a78bfa;
+      --border: rgba(130, 165, 220, 0.17);
+      --glow: 0 0 35px rgba(68, 145, 255, 0.15);
+    }
 
-/* Cards */
-.grid{display:grid;gap:20px}
-.two-col{grid-template-columns:repeat(2,minmax(0,1fr))}
-.three-col{grid-template-columns:repeat(3,minmax(0,1fr))}
-.card{
-  background:linear-gradient(145deg,rgba(21,30,53,.92),rgba(13,19,36,.96));
-  border:1px solid var(--border);
-  border-radius:16px;
-  padding:25px;
-  transition:.3s;
-}
-.card:hover{
-  transform:translateY(-5px);
-  border-color:#48a9ff77;
-  box-shadow:0 15px 40px #0004;
-}
-.card h3{font-family:"Space Grotesk",sans-serif;font-size:1.15rem;margin-bottom:10px}
-.card p{color:var(--muted);font-size:.92rem}
-.tag-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
-.tag{
-  border:1px solid var(--border);
-  background:#101a30;
-  color:#c8d8f7;
-  padding:5px 10px;
-  border-radius:30px;
-  font-size:.76rem;
-}
-.card-link{
-  display:inline-block;
-  margin-top:18px;
-  color:var(--cyan);
-  font-weight:700;
-  font-size:.88rem;
-}
-.about-copy{color:var(--muted)}
-.about-copy p+p{margin-top:15px}
-.education-card{margin-top:22px}
-.education-card strong,.skill-card h3{color:var(--cyan)}
-.skill-card p{line-height:2}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-/* Experience */
-.timeline{border-left:2px solid #344768;padding-left:28px;margin-left:8px}
-.timeline-item{position:relative;padding:0 0 32px}
-.timeline-item:before{
-  content:"";
-  position:absolute;
-  left:-36px;top:7px;
-  width:13px;height:13px;
-  border-radius:50%;
-  background:var(--cyan);
-  box-shadow:0 0 15px var(--cyan);
-}
-.timeline-date{color:var(--cyan);font-size:.83rem;font-weight:700}
-.timeline-item h3{font-size:1.1rem;margin:5px 0}
-.timeline-item p{color:var(--muted);font-size:.91rem}
+    body {
+      background:
+        radial-gradient(circle at 15% 10%, rgba(40, 105, 190, 0.13), transparent 30%),
+        radial-gradient(circle at 85% 35%, rgba(111, 72, 190, 0.12), transparent 28%),
+        var(--bg);
+      color: var(--text);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
 
-/* Project filters */
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:25px}
-.filter-btn{
-  background:var(--surface);
-  border:1px solid var(--border);
-  color:var(--muted);
-  padding:8px 15px;
-  border-radius:30px;
-  cursor:pointer;
-}
-.filter-btn.active,.filter-btn:hover{
-  color:#07101c;
-  background:var(--cyan);
-  border-color:var(--cyan);
-}
-.project-card[hidden]{display:none}
-.project-card{display:flex;flex-direction:column}
-.project-card .card-link{margin-top:auto;padding-top:16px}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-/* Contact and footer */
-.contact-card{text-align:center}
-.contact-card p{margin:8px 0}
-.contact-card a{color:var(--cyan);overflow-wrap:anywhere}
-footer{
-  border-top:1px solid var(--border);
-  padding:28px 0;
-  text-align:center;
-  color:var(--muted);
-  font-size:.85rem;
-}
-.back-top{
-  position:fixed;
-  bottom:22px;right:22px;
-  width:44px;height:44px;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  background:var(--cyan);
-  color:#07101c;
-  font-size:1.3rem;
-  font-weight:700;
-  opacity:0;
-  pointer-events:none;
-  transition:.25s;
-}
-.back-top.visible{opacity:1;pointer-events:auto}
+    button {
+      font: inherit;
+    }
 
-@media(max-width:900px){
-  .three-col{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero-grid{gap:35px}
-  .nav-links{gap:12px}
-  .nav-links a{font-size:.78rem}
-}
-@media(max-width:700px){
-  .menu-toggle{display:block}
-  .nav-links{
-    display:none;
-    position:absolute;
-    top:76px;left:0;right:0;
-    padding:20px 5%;
-    background:#0b1020;
-    border-bottom:1px solid var(--border);
-    flex-direction:column;
-    align-items:flex-start;
-  }
-  .nav-links.open{display:flex}
-  .hero{min-height:auto}
-  .hero-grid{grid-template-columns:1fr;text-align:center}
-  .hero p{margin:auto}
-  .hero-actions{justify-content:center}
-  .hero-image-wrap{max-width:250px}
-  .two-col,.three-col{grid-template-columns:1fr}
-  .section{padding:70px 0}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
-}
-</style>
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    .section {
+      padding: 100px 0;
+      scroll-margin-top: 85px;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      font-size: 0.78rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .section-heading h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin: 10px 0;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .gradient-text {
+      background: linear-gradient(100deg, var(--cyan), var(--blue), var(--purple));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Navigation */
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(7, 11, 22, 0.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 75px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .logo {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.88rem;
+      color: var(--muted);
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* Buttons */
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      padding: 12px 21px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: 0.3s ease;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: linear-gradient(110deg, #2478df, #6554d9);
+      color: white;
+      box-shadow: 0 8px 28px rgba(51, 112, 225, 0.22);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 35px rgba(51, 112, 225, 0.35);
+    }
+
+    .btn-outline {
+      border-color: rgba(91, 190, 230, 0.55);
+      color: var(--cyan);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(82, 224, 223, 0.09);
+      transform: translateY(-3px);
+    }
+
+    /* Hero */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 125px 0 70px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      align-items: center;
+      gap: 60px;
+    }
+
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--cyan);
+      border: 1px solid rgba(82, 224, 223, 0.25);
+      background: rgba(82, 224, 223, 0.06);
+      border-radius: 50px;
+      padding: 7px 14px;
+      font-size: 0.8rem;
+      margin-bottom: 24px;
+    }
+
+    .availability::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #55e6a5;
+      box-shadow: 0 0 12px #55e6a5;
+    }
+
+    .hero h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      line-height: 1.08;
+      letter-spacing: -2px;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      color: #d6e3fa;
+      font-size: clamp(1.1rem, 2.5vw, 1.55rem);
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    .hero-description {
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 30px;
+      font-size: 1.03rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-bottom: 28px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .social-links a {
+      color: var(--muted);
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      color: var(--cyan);
+    }
+
+    .profile-wrap {
+      position: relative;
+      width: min(350px, 100%);
+      margin: auto;
+    }
+
+    .profile-ring {
+      padding: 9px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--blue), var(--purple));
+      box-shadow: 0 0 60px rgba(64, 151, 255, 0.23);
+      animation: float 5s ease-in-out infinite;
+    }
+
+    .profile-ring img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center 30%;
+      border-radius: 50%;
+      border: 5px solid var(--bg);
+      background: var(--bg-light);
+    }
+
+    .profile-caption {
+      text-align: center;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .glass-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      padding: 28px;
+      box-shadow: var(--glow);
+    }
+
+    .glass-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+    }
+
+    .glass-card p {
+      color: var(--muted);
+      margin-bottom: 13px;
+    }
+
+    .detail-list {
+      list-style: none;
+    }
+
+    .detail-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .detail-list li:last-child {
+      border-bottom: 0;
+    }
+
+    .detail-list strong {
+      color: var(--text);
+    }
+
+    /* Skills */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 25px;
+      transition: 0.3s;
+    }
+
+    .skill-card:hover,
+    .project-card:hover,
+    .experience-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(82, 224, 223, 0.45);
+      box-shadow: var(--glow);
+    }
+
+    .skill-icon {
+      font-size: 1.7rem;
+      margin-bottom: 12px;
+    }
+
+    .skill-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(79, 145, 220, 0.1);
+      color: #c6d9f7;
+      border: 1px solid rgba(102, 160, 225, 0.17);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 0.78rem;
+    }
+
+    /* Projects */
+
+    .project-filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .filter-btn {
+      background: var(--bg-light);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 15px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      color: var(--cyan);
+      border-color: var(--cyan);
+      background: rgba(82, 224, 223, 0.08);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 27px;
+      display: flex;
+      flex-direction: column;
+      transition: 0.3s;
+    }
+
+    .project-category {
+      color: var(--cyan);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .project-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+      margin-bottom: 18px;
+      flex: 1;
+    }
+
+    .project-card .tags {
+      margin-bottom: 20px;
+    }
+
+    .project-link {
+      color: var(--cyan);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .project-link:hover {
+      color: white;
+    }
+
+    /* Experience */
+
+    .experience-list {
+      max-width: 850px;
+      margin: auto;
+      display: grid;
+      gap: 20px;
+    }
+
+    .experience-card {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 25px 28px;
+      transition: 0.3s;
+    }
+
+    .experience-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.2rem;
+    }
+
+    .experience-card .company {
+      color: var(--cyan);
+      font-weight: 600;
+      margin: 4px 0;
+    }
+
+    .experience-card .date {
+      color: #8998b2;
+      font-size: 0.82rem;
+      margin-bottom: 12px;
+    }
+
+    .experience-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    /* Education */
+
+    .education-card {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .education-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      margin-bottom: 8px;
+    }
+
+    /* Soft skills */
+
+    .soft-skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .soft-skills span {
+      padding: 12px 19px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: var(--card);
+      color: #d5e3f7;
+    }
+
+    /* Freelance */
+
+    .freelance-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .freelance-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 28px;
+    }
+
+    .freelance-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      margin-bottom: 12px;
+    }
+
+    .freelance-card p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    /* Contact */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 25px;
+    }
+
+    .contact-item {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--border);
+      overflow-wrap: anywhere;
+    }
+
+    .contact-item:last-child {
+      border: 0;
+    }
+
+    .contact-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-bottom: 4px;
+    }
+
+    .contact-item a {
+      color: var(--cyan);
+    }
+
+    .contact-note {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      padding: 27px 0;
+      text-align: center;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .back-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 43px;
+      height: 43px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: #1a5eac;
+      color: white;
+      z-index: 900;
+      opacity: 0;
+      pointer-events: none;
+      transition: 0.3s;
+    }
+
+    .back-top.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Responsive design */
+
+    @media (max-width: 950px) {
+      .nav-links {
+        gap: 13px;
+      }
+
+      .nav-links a {
+        font-size: 0.78rem;
+      }
+
+      .hero-grid {
+        gap: 30px;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .section {
+        padding: 75px 0;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 22px 5%;
+        background: #0b1221;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        font-size: 0.95rem;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-top: 125px;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-content {
+        text-align: center;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons,
+      .social-links {
+        justify-content: center;
+      }
+
+      .profile-wrap {
+        width: min(280px, 80%);
+        grid-row: 1;
+      }
+
+      .projects-grid,
+      .freelance-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.65rem;
+      }
+
+      .glass-card,
+      .project-card,
+      .skill-card,
+      .experience-card {
+        padding: 21px;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
-<div class="background-glow glow-one"></div>
-<div class="background-glow glow-two"></div>
 
-<header>
-<nav class="container">
-<a class="logo" href="#home">ATCHAYA<span>.</span></a>
-<button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-<ul class="nav-links" id="navLinks">
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#projects">Projects</a></li>
-<li><a href="#experience">Experience</a></li>
-<li><a href="#achievements">Achievements</a></li>
-<li><a href="#freelance">Freelance</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-</nav>
-</header>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">Atchayasri<span>.</span></a>
 
-<main>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+      </button>
 
-<!-- HOME -->
-<section class="hero container" id="home">
-<div class="hero-grid">
-<div>
-<div class="availability">Open to internships and entry-level opportunities</div>
-<p class="eyebrow">Hello, I'm</p>
-<h1>Atchayasri <span class="gradient-text">R</span></h1>
-<h3>AI & Machine Learning | Data Science | Data Analytics</h3>
-<p>
-Final-year B.Tech Artificial Intelligence and Data Science student
-passionate about building intelligent solutions, analyzing data,
-developing applications and solving real-world problems through technology.
-I am continuously developing my skills through practical projects,
-internships and industry exposure.
-</p>
-<div class="hero-actions">
-<a class="btn btn-primary" href="#projects">Explore My Projects</a>
-<a class="btn btn-outline" href="assets/Atchayasri%20AI%20Engineer.pdf" download="Atchayasri_AI_Engineer.pdf">Download AI Engineer Resume ↓</a>
-<a class="btn btn-outline" href="assets/Atchayasri%20AIML%20Engineer.pdf" download="Atchayasri_AIML_Engineer.pdf">Download AI/ML Resume ↓</a>
-<a class="btn btn-outline" href="#contact">Contact Me</a>
-</div>
-</div>
-<div>
-<div class="hero-image-wrap">
-<img class="hero-image" src="assets/images/Atchu%20photo.jpeg" alt="Professional profile portrait of Atchayasri R">
-</div>
-<p class="image-note">Artificial Intelligence | Data Science | Analytics</p>
-</div>
-</div>
-</section>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#freelance">Freelance</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<!-- ABOUT -->
-<section class="section" id="about">
-<div class="container">
-<div class="section-heading">
-<p class="eyebrow">Discover my journey</p>
-<h2>About <span class="gradient-text">Me</span></h2>
-</div>
-<div class="grid two-col">
-<div class="about-copy">
-<p>I am pursuing a Bachelor of Technology in Artificial Intelligence and Data Science at Er. Perumal Manimekalai College of Engineering, with an expected graduation year of 2027.</p>
-<p>My interests include artificial intelligence, machine learning, deep learning, computer vision, data analytics, Generative AI, large language models and agentic AI.</p>
-<p>Through academic projects and internships, I have gained exposure to data preprocessing, model development, visualization, programming and technology-based problem solving.</p>
-<p>I enjoy learning new technologies, collaborating with teams and building solutions that address practical challenges.</p>
-</div>
-<div class="card education-card">
-<p class="eyebrow">Education</p>
-<h3>B.Tech – Artificial Intelligence & Data Science</h3>
-<p>Er. Perumal Manimekalai College of Engineering</p>
-<p>Anna University | Expected 2027</p>
-<p><strong>CGPA: 9.25</strong></p>
-<div class="tag-list">
-<span class="tag">Final Year</span>
-<span class="tag">Krishnagiri, Tamil Nadu</span>
-</div>
-</div>
-</div>
-</div>
-</section>
+  <main>
 
-<!-- SKILLS -->
-<section class="section" id="skills">
-<div class="container">
-<div class="section-heading">
-<p class="eyebrow">My technical toolkit</p>
-<h2>Skills & <span class="gradient-text">Technologies</span></h2>
-<p class="section-intro">My technical toolkit includes technologies I have used, studied or am currently developing familiarity with. I continue to strengthen these skills through practical work.</p>
-</div>
-<div class="grid three-col">
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
 
-<article class="card skill-card">
-<h3>Programming Languages</h3>
-<p>Python · SQL · R · C (Basic)</p>
-</article>
+        <div class="hero-content">
+          <div class="availability">AI & Data Science Professional</div>
 
-<article class="card skill-card">
-<h3>AI & Machine Learning</h3>
-<p>Artificial Intelligence · Machine Learning · Scikit-learn · Supervised Learning · Unsupervised Learning · Model Evaluation · Feature Engineering</p>
-</article>
+          <h1>
+            Hi, I'm<br>
+            <span class="gradient-text">Atchayasri</span>
+          </h1>
 
-<article class="card skill-card">
-<h3>Deep Learning</h3>
-<p>Neural Networks · CNN · ANN · TensorFlow · Keras · Deep Learning Model Development</p>
-</article>
+          <h2>Artificial Intelligence | Machine Learning | Data Science</h2>
 
-<article class="card skill-card">
-<h3>Data Science & Analytics</h3>
-<p>Data Cleaning · Data Preprocessing · EDA · Pandas · NumPy · Matplotlib · Seaborn · Excel · Tableau · Power BI</p>
-</article>
+          <p class="hero-description">
+            I am a B.Tech Artificial Intelligence and Data Science student
+            passionate about building intelligent solutions, exploring
+            emerging AI technologies, transforming data into insights,
+            and developing practical technology applications.
+          </p>
 
-<article class="card skill-card">
-<h3>Computer Vision</h3>
-<p>OpenCV · Image Processing · Object Detection · Object Tracking · MediaPipe · Image Classification</p>
-</article>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">Explore My Projects →</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
 
-<article class="card skill-card">
-<h3>Generative AI & LLM</h3>
-<p>Generative AI · Large Language Models · Prompt Engineering · Retrieval-Augmented Generation · Embeddings · Vector Database Concepts</p>
-</article>
+          <div class="social-links">
+            <a href="https://github.com/atchayasri19" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://linkedin.com/in/atchayasri19" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
 
-<article class="card skill-card">
-<h3>Agentic AI Ecosystem</h3>
-<p>AI Agents · Agentic AI Concepts · LangChain · LangGraph · Tool Calling · Workflow Orchestration</p>
-</article>
+        <div>
+          <div class="profile-wrap">
+            <div class="profile-ring">
+              <img
+                src="assets/images/Atchu%20photo.jpeg"
+                alt="Atchayasri profile photograph"
+                onerror="this.onerror=null; this.src='https://placehold.co/400x400/101a2e/52e0df?text=Atchayasri';"
+              >
+            </div>
+          </div>
+          <p class="profile-caption">Building ideas through technology and innovation.</p>
+        </div>
 
-<article class="card skill-card">
-<h3>Development & Tools</h3>
-<p>Jupyter Notebook · VS Code · Google Colab · Git · GitHub · MySQL · REST API Fundamentals</p>
-</article>
+      </div>
+    </section>
 
-<article class="card skill-card">
-<h3>Professional Skills</h3>
-<p>Leadership · Communication · Teamwork · Problem-Solving · Adaptability · Time Management · Analytical Thinking · Collaboration</p>
-</article>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Get to know me</span>
+          <h2>About <span class="gradient-text">Me</span></h2>
+          <p>A little about my academic background, interests and professional goals.</p>
+        </div>
 
-</div>
-</div>
-</section>
+        <div class="about-grid">
+          <div class="glass-card">
+            <h3>My Professional Journey</h3>
+            <p>
+              I am pursuing a Bachelor of Technology in Artificial Intelligence
+              and Data Science. My interests include Artificial Intelligence,
+              Machine Learning, Deep Learning, Data Analytics, Generative AI
+              and intelligent application development.
+            </p>
+            <p>
+              Through academic projects, internships and independent learning,
+              I continue to develop my technical knowledge and problem-solving
+              abilities. I enjoy exploring new tools and applying technology
+              to practical challenges.
+            </p>
+            <p>
+              My goal is to grow as a technology professional and contribute
+              to meaningful projects in AI, Data Science and software development.
+            </p>
+          </div>
 
-<!-- PROJECTS -->
-<section class="section" id="projects">
-<div class="container">
-<div class="section-heading">
-<p class="eyebrow">What I've been building</p>
-<h2>Featured <span class="gradient-text">Projects</span></h2>
-<p class="section-intro">Explore my academic, machine-learning, computer-vision, data and development projects. Open the repositories to view source code and documentation.</p>
-</div>
+          <div class="glass-card">
+            <h3>Profile Details</h3>
+            <ul class="detail-list">
+              <li><strong>Degree:</strong> B.Tech – Artificial Intelligence & Data Science</li>
+              <li><strong>College:</strong> Er. Perumal Manimekalai College of Engineering</li>
+              <li><strong>Expected Graduation:</strong> 2027</li>
+              <li><strong>CGPA:</strong> 9.25</li>
+              <li><strong>Location:</strong> Krishnagiri, Tamil Nadu, India</li>
+              <li><strong>Career Interests:</strong> AI/ML, Data Science, Data Analytics, Python Development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="filters" aria-label="Filter projects">
-<button class="filter-btn active" data-filter="all">All Projects</button>
-<button class="filter-btn" data-filter="ai">AI / ML</button>
-<button class="filter-btn" data-filter="vision">Computer Vision</button>
-<button class="filter-btn" data-filter="data">Data</button>
-<button class="filter-btn" data-filter="web">Web Development</button>
-</div>
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Technical capabilities</span>
+          <h2>My <span class="gradient-text">Skills</span></h2>
+          <p>Technologies, tools and professional capabilities I am developing and working with.</p>
+        </div>
 
-<div class="grid three-col" id="projectGrid">
+        <div class="skills-grid">
 
-<article class="card project-card" data-category="vision ai">
-<h3>Hand Gesture Slide Controller</h3>
-<p>Gesture-controlled presentation navigation using webcam input and computer-vision techniques.</p>
-<div class="tag-list"><span class="tag">Python</span><span class="tag">MediaPipe</span><span class="tag">OpenCV</span><span class="tag">PyAutoGUI</span></div>
-<a class="card-link" href="https://github.com/atchayasri19/Hand-gesture-slide-controller" target="_blank" rel="noopener">View GitHub ↗</a>
-</article>
+          <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Programming Languages</h3>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">R</span>
+              <span class="tag">C – Basics</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript – Basics</span>
+            </div>
+          </div>
 
-<article class="card project-card" data-category="vision ai">
-<h3>Object Tracking Based on Colour</h3>
-<p>A computer-vision project focused on identifying and tracking objects based on colour.</p>
-<div class="tag-list"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">Computer Vision</span></div>
-<a class="card-link" href="https://github.com/atchayasri19/object-tracking-based-on-colour" target="_blank" rel="noopener">View GitHub ↗</a>
-</article>
+          <div class="skill-card">
+            <div class="skill-icon">🤖</div>
+            <h3>AI & Machine Learning</h3>
+            <div class="tags">
+              <span class="tag">Artificial Intelligence</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">Deep Learning</span>
+              <span class="tag">Scikit-learn</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">Keras</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">Computer Vision</span>
+            </div>
+          </div>
 
-<article class="card project-card" data-category="data ai">
-<h3>IPL 2026 Prediction</h3>
-<p>A prediction-focused project. Visit the repository for its implementation, dataset and methodology.</p>
-<div class="tag-list"><span class="tag">Python</span><span class="tag">Prediction</span><span class="tag">Data Analysis</span></div>
-<a class="card-link" href="https://github.com/atchayasri19/IPL-2026-Prediction" target="_blank" rel="noopener">View GitHub ↗</a>
-</article>
+          <div class="skill-card">
+            <div class="skill-icon">📊</div>
+            <h3>Data Science & Analytics</h3>
+            <div class="tags">
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Matplotlib</span>
+              <span class="tag">Seaborn</span>
+              <span class="tag">Excel</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Tableau</span>
+              <span class="tag">Data Cleaning</span>
+              <span class="tag">Data Visualization</span>
+            </div>
+          </div>
 
-<article class="card project-card" data-category="ai vision">
-<h3>Plant Disease Detection & Pesticide Recommendation</h3>
-<p>Academic project exploring plant disease identification through image classification and pesticide recommendation.</p>
-<div class="tag-list"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">OpenCV</span></div>
-<span class="card-link">Academic Project</span>
-</article>
+          <div class="skill-card">
+            <div class="skill-icon">🧠</div>
+            <h3>Generative AI & LLM</h3>
+            <div class="tags">
+              <span class="tag">Generative AI</span>
+              <span class="tag">Large Language Models</span>
+              <span class="tag">Prompt Engineering</span>
+              <span class="tag">RAG Concepts</span>
+              <span class="tag">Embeddings</span>
+              <span class="tag">Vector Databases</span>
+              <span class="tag">LLM APIs</span>
+            </div>
+          </div>
 
-<article class="card project-card" data-category="ai vision">
-<h3>Handwritten Digit Recognition</h3>
-<p>A handwritten digit classification project using neural-network and CNN-based deep-learning techniques.</p>
-<div class="tag-list"><span class="tag">Python</span><span class="tag">CNN</span><span class="tag">ANN</span><span class="tag">TensorFlow</span></div>
-<span class="card-link">Academic Project</span>
-</article>
+          <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>Agentic AI & Frameworks</h3>
+            <div class="tags">
+              <span class="tag">Agentic AI Concepts</span>
+              <span class="tag">AI Agents</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">Tool Calling</span>
+              <span class="tag">Workflow Automation</span>
+              <span class="tag">API Integration</span>
+            </div>
+          </div>
 
-<article class="card project-card" data-category="ai vision">
-<h3>AI-Based Hazardous Material Detection</h3>
-<p>A computer-vision project exploring the detection and classification of hazardous materials in images.</p>
-<div class="tag-list"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">OpenCV</span></div>
-<span class="card-link">Academic Project</span>
-</article>
+          <div class="skill-card">
+            <div class="skill-icon">🛠️</div>
+            <h3>Tools & Development</h3>
+            <div class="tags">
+              <span class="tag">Jupyter Notebook</span>
+              <span class="tag">Google Colab</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">Flask</span>
+            </div>
+          </div>
 
-<article class="card project-card" data-category="ai">
-<h3>Disaster Intelligence & Emergency Response</h3>
-<p>Final-year software project developing disaster-type detection, damage assessment, vulnerability analysis, emergency prioritization and safety recommendations.</p>
-<div class="tag-list"><span class="tag">AI / ML</span><span class="tag">Python</span><span class="tag">Computer Vision</span></div>
-<span class="card-link">Final-Year Project – In Development</span>
-</article>
+        </div>
 
-<article class="card project-card" data-category="web">
-<h3>SK Smart AI Technologies Website</h3>
-<p>Company website showcasing website development, UI/UX design and automation services.</p>
-<div class="tag-list"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-<a class="card-link" href="https://github.com/atchayasri19/sk-smart-company" target="_blank" rel="noopener">View GitHub ↗</a>
-</article>
+        <p class="contact-note" style="text-align:center; margin-top:22px;">
+          Skills listed reflect my learning and practical exposure. My proficiency varies by technology.
+        </p>
+      </div>
+    </section>
 
-<article class="card project-card" data-category="web">
-<h3>Website Development Projects</h3>
-<p>Additional website-development repositories and frontend work.</p>
-<div class="tag-list"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Web Development</span></div>
-<a class="card-link" href="https://github.com/atchayasri19/WEBSITE" target="_blank" rel="noopener">WEBSITE Repository ↗</a>
-<a class="card-link" href="https://github.com/atchayasri19/website-developer" target="_blank" rel="noopener">Website Developer ↗</a>
-<a class="card-link" href="https://github.com/atchayasri19/sk-smart-website" target="_blank" rel="noopener">SK Smart Website ↗</a>
-</article>
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">What I have built</span>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+          <p>Explore my academic, technical and development projects on GitHub.</p>
+        </div>
 
-</div>
-</div>
-</section>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="ai">AI & ML</button>
+          <button class="filter-btn" data-filter="data">Data Science</button>
+          <button class="filter-btn" data-filter="development">Development</button>
+        </div>
 
-<!-- EXPERIENCE -->
-<section class="section" id="experience">
-<div class="container">
-<div class="section-heading">
-<p class="eyebrow">Learning through industry exposure</p>
-<h2>Internship <span class="gradient-text">Experience</span></h2>
-</div>
-<div class="timeline">
+        <div class="projects-grid">
 
-<div class="timeline-item">
-<span class="timeline-date">Current</span>
-<h3>Data Analytics Intern — Flint Data</h3>
-<p>Currently undertaking an internship in Data Analytics, developing practical exposure to analytical workflows and industry-oriented data tasks.</p>
-</div>
+          <article class="project-card" data-category="ai">
+            <span class="project-category">Computer Vision · AI</span>
+            <h3>Hand Gesture Slide Controller</h3>
+            <p>
+              A gesture-based presentation controller that uses webcam input
+              and hand tracking to support slide navigation through hand gestures.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">MediaPipe</span>
+              <span class="tag">PyAutoGUI</span>
+            </div>
+            <a class="project-link" href="https://github.com/atchayasri19/Hand-gesture-slide-controller" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a>
+          </article>
 
-<div class="timeline-item">
-<span class="timeline-date">June – July 2026</span>
-<h3>Information Security Management Intern — ISRDF</h3>
-<p>Gained exposure to information security management, cybersecurity awareness, data protection, security policies and risk-management concepts.</p>
-</div>
+          <article class="project-card" data-category="data">
+            <span class="project-category">Data Science · Prediction</span>
+            <h3>IPL 2026 Prediction</h3>
+            <p>
+              A cricket-related prediction project exploring data and
+              predictive modelling for IPL 2026.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Data Analysis</span>
+              <span class="tag">Prediction</span>
+            </div>
+            <a class="project-link" href="https://github.com/atchayasri19/IPL-2026-Prediction" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a>
+          </article>
 
-<div class="timeline-item">
-<span class="timeline-date">December 2025 – January 2026</span>
-<h3>AI/ML Intern — White and Box, Bengaluru</h3>
-<p>Industry internship exposure in artificial intelligence and machine learning, including Python-based technical learning and project activities.</p>
-</div>
+          <article class="project-card" data-category="ai">
+            <span class="project-category">Computer Vision · Tracking</span>
+            <h3>Object Tracking Based on Colour</h3>
+            <p>
+              A computer vision project that detects and tracks objects
+              based on selected colour ranges in a visual input.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">Image Processing</span>
+            </div>
+            <a class="project-link" href="https://github.com/atchayasri19/object-tracking-based-on-colour" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a>
+          </article>
 
-<div class="timeline-item">
-<span class="timeline-date">June – July 2025</span>
-<h3>Data Science & Machine Learning Intern — VEI Technologies</h3>
-<p>Worked with Python and data-science tools, gaining exposure to data preprocessing, analysis and visualization.</p>
-</div>
+          <article class="project-card" data-category="development">
+            <span class="project-category">Web Development</span>
+            <h3>SK Smart AI Technologies</h3>
+            <p>
+              A company website presenting digital services, website
+              development, UI/UX design and technology solutions.
+            </p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Web Design</span>
+            </div>
+            <a class="project-link" href="https://github.com/atchayasri19/sk-smart-company" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a>
+          </article>
 
-</div>
-</div>
-</section>
+          <article class="project-card" data-category="development">
+            <span class="project-category">Web Development</span>
+            <h3>Website Developer Projects</h3>
+            <p>
+              A collection of website development work and experiments
+              focused on creating responsive web experiences.
+            </p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a class="project-link" href="https://github.com/atchayasri19/website-developer" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a>
+          </article>
 
-<!-- ACHIEVEMENTS -->
-<section class="section" id="achievements">
-<div class="container">
-<div class="section-heading">
-<p class="eyebrow">Milestones and learning</p>
-<h2>Achievements & <span class="gradient-text">Certifications</span></h2>
-</div>
-<div class="grid two-col">
+          <article class="project-card" data-category="development">
+            <span class="project-category">Web Development</span>
+            <h3>Website Project</h3>
+            <p>
+              A web development repository containing website-related
+              implementation and design work.
+            </p>
+            <div class="tags">
+              <span class="tag">Web Development</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <a class="project-link" href="https://github.com/atchayasri19/WEBSITE" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a>
+          </article>
 
-<article class="card">
-<h3>Achievements</h3>
-<p>First Prize in a Quiz Competition and recognition for a presentation on the Role of AI in Society.</p>
-<p style="margin-top:12px">Third Prize in a presentation on AI in Agriculture.</p>
-<p style="margin-top:12px">Presented an AI-based pest detection and pesticide recommendation project at a Mini Project Expo.</p>
-<p style="margin-top:12px">Participated in AI hackathons at Periyar Maniammai and KIT College.</p>
-</article>
+        </div>
 
-<article class="card">
-<h3>Certifications & Workshops</h3>
-<p>Artificial Intelligence using Python – VEI Technologies.</p>
-<p style="margin-top:12px">Data Analytics – Novi Tech R&D.</p>
-<p style="margin-top:12px">Data Science and AI Workshop – DataMites.</p>
-<p style="margin-top:12px">Python – W3Schools.</p>
-<p style="margin-top:12px">R Programming – Simplilearn.</p>
-</article>
+        <div style="text-align:center; margin-top:35px;">
+          <a class="btn btn-outline" href="https://github.com/atchayasri19?tab=repositories" target="_blank" rel="noopener noreferrer">
+            Explore All GitHub Repositories ↗
+          </a>
+        </div>
+      </div>
+    </section>
 
-<article class="card">
-<h3>Languages</h3>
-<div class="tag-list">
-<span class="tag">Tamil</span>
-<span class="tag">English</span>
-<span class="tag">Telugu</span>
-</div>
-</article>
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Professional growth</span>
+          <h2>Internship <span class="gradient-text">Experience</span></h2>
+          <p>My internship journey and exposure to different technology domains.</p>
+        </div>
 
-<article class="card">
-<h3>Professional Strengths</h3>
-<div class="tag-list">
-<span class="tag">Leadership</span>
-<span class="tag">Communication</span>
-<span class="tag">Teamwork</span>
-<span class="tag">Problem-Solving</span>
-<span class="tag">Adaptability</span>
-<span class="tag">Time Management</span>
-<span class="tag">Analytical Thinking</span>
-</div>
-</article>
+        <div class="experience-list">
 
-</div>
-</div>
-</section>
+          <div class="experience-card">
+            <h3>Data Analytics Intern</h3>
+            <div class="company">Flint Data</div>
+            <div class="date">Currently working</div>
+            <p>
+              Currently gaining practical exposure to Data Analytics
+              and developing my analytical and data-handling skills.
+            </p>
+          </div>
 
-<!-- FREELANCE -->
-<section class="section" id="freelance">
-<div class="container">
-<div class="section-heading">
-<p class="eyebrow">Independent and creative work</p>
-<h2>Freelance & <span class="gradient-text">Creative Work</span></h2>
-<p class="section-intro">Explore my separate business and creative portfolios.</p>
-</div>
-<div class="grid two-col">
+          <div class="experience-card">
+            <h3>Information Security Management Intern</h3>
+            <div class="company">ISRDF – Krishnagiri</div>
+            <div class="date">2026</div>
+            <p>
+              Internship exposure to Information Security Management
+              and related professional practices.
+            </p>
+          </div>
 
-<article class="card">
-<h3>SK Smart AI Technologies</h3>
-<p>My business portfolio showcasing website development, UI/UX design and automation services.</p>
-<a class="card-link" href="https://sksmartaitechnologies.netlify.app/" target="_blank" rel="noopener">Visit Company Portfolio ↗</a>
-</article>
+          <div class="experience-card">
+            <h3>AI/ML Intern</h3>
+            <div class="company">White and Box – Bengaluru</div>
+            <div class="date">December 2025 – January 2026</div>
+            <p>
+              Internship experience in the Artificial Intelligence
+              and Machine Learning domain.
+            </p>
+          </div>
 
-<article class="card">
-<h3>Graphic Design Portfolio</h3>
-<p>A separate portfolio showcasing my creative and graphic-design work.</p>
-<a class="card-link" href="https://atchayasri19.github.io/atchayasri-portfolio/" target="_blank" rel="noopener">View Design Portfolio ↗</a>
-</article>
+          <div class="experience-card">
+            <h3>Data Science & Machine Learning Intern</h3>
+            <div class="company">3VI Technologies</div>
+            <div class="date">June 2025 – July 2025</div>
+            <p>
+              Internship experience focused on Data Science and
+              Machine Learning concepts and practical learning.
+            </p>
+          </div>
 
-</div>
-</div>
-</section>
+        </div>
+      </div>
+    </section>
 
-<!-- CONTACT -->
-<section class="section" id="contact">
-<div class="container">
-<div class="section-heading">
-<p class="eyebrow">Let's connect</p>
-<h2>Get In <span class="gradient-text">Touch</span></h2>
-<p class="section-intro">Interested in discussing opportunities, projects or collaboration? Feel free to contact me.</p>
-</div>
-<div class="grid two-col">
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Academic background</span>
+          <h2>My <span class="gradient-text">Education</span></h2>
+        </div>
 
-<div class="card contact-card">
-<h3>Email</h3>
-<p><a href="mailto:atchayasriravi17@gmail.com">atchayasriravi17@gmail.com</a></p>
-</div>
+        <div class="glass-card education-card">
+          <h3>Bachelor of Technology – Artificial Intelligence & Data Science</h3>
+          <p class="company" style="color:var(--cyan);">
+            Er. Perumal Manimekalai College of Engineering
+          </p>
+          <p>Expected Graduation: 2027</p>
+          <p>CGPA: 9.25</p>
+          <p>Krishnagiri, Tamil Nadu, India</p>
+        </div>
+      </div>
+    </section>
 
-<div class="card contact-card">
-<h3>Phone</h3>
-<p><a href="tel:+919080556062">+91 9080556062</a></p>
-</div>
+    <!-- SOFT SKILLS -->
+    <section class="section" id="soft-skills">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Beyond technical knowledge</span>
+          <h2>Professional <span class="gradient-text">Strengths</span></h2>
+          <p>Personal and professional skills that support effective collaboration and continuous learning.</p>
+        </div>
 
-<div class="card contact-card">
-<h3>LinkedIn</h3>
-<p><a href="https://linkedin.com/in/atchayasri19" target="_blank" rel="noopener">linkedin.com/in/atchayasri19 ↗</a></p>
-</div>
+        <div class="soft-skills">
+          <span>Leadership</span>
+          <span>Communication</span>
+          <span>Teamwork</span>
+          <span>Problem Solving</span>
+          <span>Critical Thinking</span>
+          <span>Time Management</span>
+          <span>Adaptability</span>
+          <span>Creativity</span>
+          <span>Decision Making</span>
+          <span>Continuous Learning</span>
+          <span>Presentation Skills</span>
+          <span>Project Coordination</span>
+        </div>
+      </div>
+    </section>
 
-<div class="card contact-card">
-<h3>GitHub</h3>
-<p><a href="https://github.com/atchayasri19" target="_blank" rel="noopener">github.com/atchayasri19 ↗</a></p>
-</div>
+    <!-- FREELANCE -->
+    <section class="section" id="freelance">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Independent & creative work</span>
+          <h2>Freelance & <span class="gradient-text">Creative Work</span></h2>
+          <p>Explore my independent work and business-related digital projects.</p>
+        </div>
 
-</div>
-</div>
-</section>
+        <div class="freelance-grid">
 
-</main>
+          <div class="freelance-card">
+            <h3>SK Smart AI Technologies</h3>
+            <p>
+              My technology venture focused on website development,
+              UI/UX design and digital solutions for businesses.
+            </p>
+            <a class="btn btn-outline" href="https://sksmartaitechnologies.netlify.app/" target="_blank" rel="noopener noreferrer">
+              Visit Company Portfolio ↗
+            </a>
+          </div>
 
-<footer>
-<div class="container">
-<p>© <span id="year"></span> Atchayasri R. Designed with curiosity and a passion for technology.</p>
-</div>
-</footer>
+          <div class="freelance-card">
+            <h3>Graphic Design Portfolio</h3>
+            <p>
+              Explore my creative design work and visual communication projects.
+            </p>
+            <a class="btn btn-outline" href="https://atchayasri19.github.io/atchayasri-portfolio/" target="_blank" rel="noopener noreferrer">
+              View Design Portfolio ↗
+            </a>
+          </div>
 
-<a href="#home" class="back-top" id="backTop" aria-label="Back to top">↑</a>
+        </div>
+      </div>
+    </section>
 
-<script>
-const menuToggle=document.getElementById("menuToggle");
-const navLinks=document.getElementById("navLinks");
+    <!-- RESUMES -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Career documents</span>
+          <h2>My <span class="gradient-text">Resumes</span></h2>
+          <p>Choose the resume that best matches the role you are applying for.</p>
+        </div>
 
-menuToggle.addEventListener("click",()=>{
-  const isOpen=navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded",String(isOpen));
-});
+        <div class="freelance-grid">
 
-navLinks.querySelectorAll("a").forEach(link=>{
-  link.addEventListener("click",()=>{
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded","false");
-  });
-});
+          <div class="freelance-card">
+            <h3>AI Engineer Resume</h3>
+            <p>Resume focused on Artificial Intelligence and related technology roles.</p>
+            <a
+              class="btn btn-primary"
+              href="assets/Atchayasri%20AI%20Engineer.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View AI Engineer Resume ↗
+            </a>
+            <br><br>
+            <a
+              class="btn btn-outline"
+              href="assets/Atchayasri%20AI%20Engineer.pdf"
+              download
+            >
+              Download PDF ↓
+            </a>
+          </div>
 
-document.getElementById("year").textContent=new Date().getFullYear();
+          <div class="freelance-card">
+            <h3>AI/ML Engineer Resume</h3>
+            <p>Resume focused on Artificial Intelligence and Machine Learning roles.</p>
+            <a
+              class="btn btn-primary"
+              href="assets/Atchayasri%20AIML%20Engineer.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View AI/ML Engineer Resume ↗
+            </a>
+            <br><br>
+            <a
+              class="btn btn-outline"
+              href="assets/Atchayasri%20AIML%20Engineer.pdf"
+              download
+            >
+              Download PDF ↓
+            </a>
+          </div>
 
-const backTop=document.getElementById("backTop");
-window.addEventListener("scroll",()=>{
-  backTop.classList.toggle("visible",window.scrollY>450);
-});
+        </div>
+      </div>
+    </section>
 
-const filterButtons=document.querySelectorAll(".filter-btn");
-const projectCards=document.querySelectorAll(".project-card");
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Let's connect</span>
+          <h2>Contact <span class="gradient-text">Me</span></h2>
+          <p>Feel free to connect for professional opportunities, collaborations and technology discussions.</p>
+        </div>
 
-filterButtons.forEach(button=>{
-  button.addEventListener("click",()=>{
-    filterButtons.forEach(item=>item.classList.remove("active"));
-    button.classList.add("active");
+        <div class="contact-grid">
 
-    const filter=button.dataset.filter;
+          <div class="glass-card">
+            <h3>Get in Touch</h3>
 
-    projectCards.forEach(card=>{
-      const categories=card.dataset.category.split(" ");
-      card.hidden=filter!=="all"&&!categories.includes(filter);
+            <div class="contact-item">
+              <span>Email</span>
+              <a href="mailto:atchayasriravi17@gmail.com">atchayasriravi17@gmail.com</a>
+            </div>
+
+            <div class="contact-item">
+              <span>Phone</span>
+              <a href="tel:+919080556062">+91 9080556062</a>
+            </div>
+
+            <div class="contact-item">
+              <span>Location</span>
+              <strong>Krishnagiri, Tamil Nadu, India</strong>
+            </div>
+
+            <div class="contact-item">
+              <span>LinkedIn</span>
+              <a href="https://linkedin.com/in/atchayasri19" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/atchayasri19 ↗
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span>GitHub</span>
+              <a href="https://github.com/atchayasri19" target="_blank" rel="noopener noreferrer">
+                github.com/atchayasri19 ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="glass-card">
+            <h3>Open to Opportunities</h3>
+            <p>
+              I am interested in exploring opportunities related to
+              Artificial Intelligence, Machine Learning, Data Science,
+              Data Analytics and Python Development.
+            </p>
+            <p>
+              I welcome opportunities to learn, collaborate and contribute
+              to meaningful technology projects.
+            </p>
+
+            <br>
+
+            <a class="btn btn-primary" href="mailto:atchayasriravi17@gmail.com?subject=Professional%20Opportunity">
+              Send Me an Email →
+            </a>
+
+            <br><br>
+
+            <p class="contact-note">
+              For a quick conversation, you can also reach me by phone
+              or connect with me on LinkedIn.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Atchayasri. Designed with passion for technology and innovation.</p>
+      <p style="margin-top:5px;">Artificial Intelligence · Machine Learning · Data Science</p>
+    </div>
+  </footer>
+
+  <a class="back-top" id="backTop" href="#home" aria-label="Back to top">↑</a>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "✕" : "☰";
     });
-  });
-});
-</script>
+
+    // Close mobile menu after selecting a link
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // Project filters
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+
+    filterButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        const filter = button.dataset.filter;
+
+        filterButtons.forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+
+        projectCards.forEach(card => {
+          const category = card.dataset.category;
+          const shouldShow = filter === "all" || category === filter;
+          card.classList.toggle("hidden", !shouldShow);
+        });
+      });
+    });
+
+    // Back-to-top button
+    const backTop = document.getElementById("backTop");
+
+    window.addEventListener("scroll", () => {
+      backTop.classList.toggle("show", window.scrollY > 450);
+    });
+
+    // Current year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
